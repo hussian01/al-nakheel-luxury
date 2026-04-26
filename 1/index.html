@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="النخيل للسيارات الفاخرة - أفخم السيارات في العراق">
+    <meta name="theme-color" content="#d4af37">
+    <title>النخيل للسيارات الفاخرة | Al-Nakheel Luxury Cars</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" data-ar="النخيل للسيارات الفاخرة" data-en="Al-Nakheel Luxury">النخيل للسيارات الفاخرة</a>
+            
+            <button class="menu-toggle" aria-label="Menu" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#hero" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                    <li><a href="#cars" data-ar="سياراتنا" data-en="Our Cars">سياراتنا</a></li>
+                    <li><a href="#why-us" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                    <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="toggle-btn" id="langToggle" aria-label="Toggle Language">EN</button>
+                    <button class="toggle-btn" id="themeToggle" aria-label="Toggle Theme">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="themeIcon">
+                            <!-- Icon updated in JS -->
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="fade-in-up" data-ar="اكتشف الفخامة الحقيقية" data-en="Discover True Luxury">اكتشف الفخامة الحقيقية</h1>
+                <p class="fade-in-up delay-1" data-ar="أفخم السيارات في العراق — بغداد، المنصور" data-en="The most luxurious cars in Iraq — Baghdad, Al-Mansour">أفخم السيارات في العراق — بغداد، المنصور</p>
+                <div class="hero-buttons fade-in-up delay-2">
+                    <a href="#cars" class="btn btn-primary" data-ar="استعرض السيارات" data-en="Browse Cars">استعرض السيارات</a>
+                    <a href="#contact" class="btn btn-outline" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section" id="stats">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-plus">+</span>
+                    <p class="stat-label" data-ar="سيارة" data-en="Cars">سيارة</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-plus">+</span>
+                    <p class="stat-label" data-ar="سنة خبرة" data-en="Years Experience">سنة خبرة</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2000">0</span>
+                    <span class="stat-plus">+</span>
+                    <p class="stat-label" data-ar="عميل راضٍ" data-en="Happy Clients">عميل راضٍ</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10">0</span>
+                    <span class="stat-plus"></span>
+                    <p class="stat-label" data-ar="ماركات عالمية" data-en="Global Brands">ماركات عالمية</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Cars Section -->
+        <section id="cars" class="cars-section">
+            <div class="section-header">
+                <h2 class="fade-in-up" data-ar="سياراتنا المميزة" data-en="Featured Cars">سياراتنا المميزة</h2>
+                <div class="filter-controls fade-in-up delay-1">
+                    <div class="filter-chips">
+                        <button class="filter-chip active" data-filter="all" data-ar="الكل" data-en="All">الكل</button>
+                        <button class="filter-chip" data-filter="new" data-ar="جديد" data-en="New">جديد</button>
+                        <button class="filter-chip" data-filter="used" data-ar="مستعمل" data-en="Used">مستعمل</button>
+                    </div>
+                    <div class="filter-actions">
+                        <select id="sortSelect" class="sort-select">
+                            <option value="newest" data-ar="الأحدث" data-en="Newest">الأحدث</option>
+                            <option value="price-low" data-ar="السعر: الأقل" data-en="Price: Low to High">السعر: الأقل</option>
+                            <option value="price-high" data-ar="السعر: الأعلى" data-en="Price: High to Low">السعر: الأعلى</option>
+                        </select>
+                        <div class="currency-toggle">
+                            <button class="currency-btn active" data-currency="IQD">د.ع</button>
+                            <button class="currency-btn" data-currency="USD">$</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cars-grid" id="carsGrid">
+                <!-- Cars will be populated by JS -->
+            </div>
+        </section>
+
+        <!-- Why Us Section -->
+        <section id="why-us" class="why-us-section">
+            <h2 class="section-title fade-in-up" data-ar="لماذا تختارنا" data-en="Why Choose Us">لماذا تختارنا</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">🏆</div>
+                    <h3 data-ar="ضمان الأصالة" data-en="Authenticity Guarantee">ضمان الأصالة</h3>
+                    <p data-ar="جميع سياراتنا مفحوصة ومضمونة الجودة والمصدر." data-en="All our cars are inspected and guaranteed for quality and source.">جميع سياراتنا مفحوصة ومضمونة الجودة والمصدر.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-1">
+                    <div class="feature-icon">🚗</div>
+                    <h3 data-ar="خدمة التوصيل" data-en="Delivery Service">خدمة التوصيل</h3>
+                    <p data-ar="نوفر خدمة توصيل سيارتك الفاخرة إلى باب بيتك في جميع المحافظات." data-en="We offer luxury car delivery to your doorstep in all provinces.">نوفر خدمة توصيل سيارتك الفاخرة إلى باب بيتك في جميع المحافظات.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-2">
+                    <div class="feature-icon">💳</div>
+                    <h3 data-ar="خيارات تقسيط" data-en="Flexible Financing">خيارات تقسيط</h3>
+                    <p data-ar="خطط دفع مرنة وميسرة تناسب ميزانيتك وتطلعاتك." data-en="Flexible and easy payment plans that suit your budget and expectations.">خطط دفع مرنة وميسرة تناسب ميزانيتك وتطلعاتك.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-3">
+                    <div class="feature-icon">🔧</div>
+                    <h3 data-ar="صيانة ما بعد البيع" data-en="After-Sales Support">صيانة ما بعد البيع</h3>
+                    <p data-ar="مركز صيانة متخصص مع قطع غيار أصلية لضمان سلامتك." data-en="Specialized maintenance center with genuine spare parts for your safety.">مركز صيانة متخصص مع قطع غيار أصلية لضمان سلامتك.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section fade-in-up">
+            <h2 class="section-title" data-ar="آراء عملائنا" data-en="Client Testimonials">آراء عملائنا</h2>
+            <div class="testimonials-scroll">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text" data-ar="تجربة شراء رائعة، تعامل راقي جداً والسيارة استلمتها بحالة الوكالة." data-en="Great testing experience, very classy dealing and I received the car in agency condition.">تجربة شراء رائعة، تعامل راقي جداً والسيارة استلمتها بحالة الوكالة.</p>
+                    <div class="client-info">
+                        <h4 data-ar="أحمد العزاوي" data-en="Ahmed Al-Azzawi">أحمد العزاوي</h4>
+                        <span data-ar="بغداد" data-en="Baghdad">بغداد</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text" data-ar="أفضل معرض سيارات في العراق، مصداقية عالية في تحديد المواصفات والأسعار." data-en="The best car showroom in Iraq, high credibility in determining specifications and prices.">أفضل معرض سيارات في العراق، مصداقية عالية في تحديد المواصفات والأسعار.</p>
+                    <div class="client-info">
+                        <h4 data-ar="عمر المهندس" data-en="Omar Al-Muhandis">عمر المهندس</h4>
+                        <span data-ar="أربيل" data-en="Erbil">أربيل</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text" data-ar="خدمة ما بعد البيع استثنائية. أنصح الجميع بالتعامل معهم." data-en="Exceptional after-sales service. I advise everyone to deal with them.">خدمة ما بعد البيع استثنائية. أنصح الجميع بالتعامل معهم.</p>
+                    <div class="client-info">
+                        <h4 data-ar="سامر الدليمي" data-en="Samer Al-Dulaimi">سامر الدليمي</h4>
+                        <span data-ar="البصرة" data-en="Basra">البصرة</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section fade-in-up">
+            <div class="contact-card">
+                <h2 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <p data-ar="المنصور، بغداد، العراق" data-en="Al-Mansour, Baghdad, Iraq">المنصور، بغداد، العراق</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📞</span>
+                        <a href="tel:+9647701234567" dir="ltr">+964 770 123 4567</a>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🕒</span>
+                        <p data-ar="9:00 ص – 9:00 م يومياً" data-en="9:00 AM - 9:00 PM Daily">9:00 ص – 9:00 م يومياً</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/9647701234567?text=مرحباً، أريد الاستفسار عن سياراتكم" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+                    </svg>
+                    <span data-ar="راسلنا على واتساب" data-en="Chat on WhatsApp">راسلنا على واتساب</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo" data-ar="النخيل للسيارات الفاخرة" data-en="Al-Nakheel Luxury">النخيل للسيارات الفاخرة</a>
+                <p data-ar="وجهتك الأولى للسيارات الفاخرة في العراق" data-en="Your premium destination for luxury cars in Iraq">وجهتك الأولى للسيارات الفاخرة في العراق</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="#" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-ar="&copy; 2025 النخيل للسيارات الفاخرة. جميع الحقوق محفوظة." data-en="&copy; 2025 Al-Nakheel Luxury. All rights reserved.">&copy; 2025 النخيل للسيارات الفاخرة. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="main.js"></script>
+</body>
+</html>
